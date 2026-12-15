@@ -498,13 +498,13 @@
   },
   {
     "slug": "classic-mac-emulator-online",
-    "title": "Mac Emulator Online: Run a Classic Macintosh in Your Browser",
-    "description": "A free Macintosh emulator online: System 6, System 7 and Mac OS 8.6 in your browser, with over 120 classic Mac games ready to play. No download, no plugin.",
+    "title": "Classic Macintosh Emulator: A Plain System 7 Mac in a Tab",
+    "description": "Boot a plain Macintosh IIfx running System 7 in your browser, with nothing loaded, and drop in your own software. How Basilisk II and SheepShaver differ.",
     "keywords": "mac emulator online, macintosh emulator online, mac emulator in browser, classic mac os emulator, system 7 emulator, mac os 7 emulator, mac os 8 emulator, basilisk ii online, sheepshaver online",
     "ogTitle": "A classic Mac emulator in your browser",
     "ogDescription": "System 6, System 7 and Mac OS 8.6, running in a tab. No download.",
     "crumb": "Mac emulator online",
-    "h1": "A classic Macintosh, running in this tab",
+    "h1": "A plain classic Macintosh emulator, running in this tab",
     "machine": "Mac-IIfx",
     "accepts": [
       ".sit",
