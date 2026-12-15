@@ -1013,7 +1013,7 @@ function collectionPage(era) {
 <main class="prose">
   ${crumbs([{ name: "Home", href: "/" }, { name: "All titles", href: "/run/" }, { name: label }])}
   <section class="card">
-    <h1 class="page-title">${esc(label)}</h1>
+    <h1 class="page-title">${esc(meta.h1 || label)}</h1>
     ${ERA_BODY[era] || ""}
   </section>
 ${playNow.length ? `  <section class="card">
@@ -1046,17 +1046,20 @@ const ERA_BODY = {
 const ERA_META = {
   "system-6": {
     "title": "Black-and-White Mac Games and Software — System 6 Online",
+    "h1": "System 6 games and software",
     "description": "System 6 on an emulated Macintosh Plus: 512×342, black and white, and fast enough for a phone. What ran on it and why it still starts in a second.",
     "keywords": "system 6 online, macintosh plus emulator, mac system 6, compact macintosh, mini vmac online, black and white mac"
   },
   "system-7": {
-    "title": "System 7 Online — Run the Classic Mac OS in Your Browser",
-    "description": "System 7 on an emulated Macintosh: colour, aliases, the Apple menu you could fill yourself. The six years most people actually remember, running in a tab.",
+    "title": "System 7 Mac Games and Software to Play Online",
+    "h1": "System 7 games and software",
+    "description": "Oregon Trail, Lemmings, Prince of Persia, Maelstrom and more Mac games from the System 7 era, playable free in your browser. Nothing to install.",
     "keywords": "system 7 online, run system 7 in browser, mac os 7, classic mac os emulator, basilisk ii online, system 7.5.3"
   },
   "mac-os-8": {
-    "title": "Mac OS 8 Online — Platinum, in Your Browser",
-    "description": "Mac OS 8 on an emulated Macintosh: the Platinum look, contextual menus and a threaded Finder. The last classic system that still felt like the old Mac.",
+    "title": "Mac OS 8 Games and Software to Play Online",
+    "h1": "Mac OS 8 games and software",
+    "description": "Escape Velocity, Oregon Trail II, Avara, Realmz and more Mac games from the Mac OS 8 era, playable free in your browser on an emulated Power Mac.",
     "keywords": "mac os 8 online, mac os 8 emulator, platinum appearance, classic mac os 8, mac os 8.1"
   },
   "mac-os-9": {
